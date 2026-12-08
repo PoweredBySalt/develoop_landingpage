@@ -7,11 +7,8 @@
 
   /* VERLÄUFE */
   --gradient-colors: var(--cyan), var(--lila);
-  --gradient-vertical: linear-gradient(to right, var(--gradient-colors));
-  --gradient-horizontal: linear-gradient(
-    to bottom right,
-    var(--gradient-colors)
-  );
+  --gradient-horizontal: linear-gradient(to right, var(--gradient-colors));
+  --gradient-diagonal: linear-gradient(to bottom right, var(--gradient-colors));
 
   /* SCHRIFTEN */
   --font-headline: "Unbounded", system-ui, sans-serif;
@@ -72,6 +69,7 @@ h3 {
   font-size: var(--font-size-h3);
   line-height: var(--line-height-h3);
 }
+
 p,
 span,
 li,

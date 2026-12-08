@@ -79,3 +79,11 @@ a {
   font-size: var(--font-size-text);
   line-height: var(--line-height-text);
 }
+
+.button-primary,
+.button-secondary {
+  display: block;
+
+  border-radius: 10px;
+  height: 3em;
+}

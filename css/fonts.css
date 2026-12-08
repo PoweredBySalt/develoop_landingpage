@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Unbounded";
+  src: url(../fonts/Unbounded-VariableFont_wght.ttf) format("truetype");
+  font-display: swap;
+  font-weight: 200 900;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url(../fonts/Figtree-VariableFont_wght.ttf) format("truetype");
+  font-display: swap;
+  font-weight: 300 900;
+}

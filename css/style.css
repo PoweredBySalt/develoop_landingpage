@@ -16,6 +16,12 @@
   /* SCHRIFTEN */
   --font-headline: "Unbounded", system-ui, sans-serif;
   --font-text: "Figtree", system-ui, sans-serif;
+
+  /*SCHRIFTGRÖßEN*/
+  --font-size-h1: clamp(1.75rem, 0.78rem + 4.13vw, 4.5rem); /* 28px → 72px */
+  --font-size-h2: clamp(1.5rem, 1.24rem + 1.13vw, 2.25rem);
+  --font-size-h3: clamp(1.25rem, 1.16rem + 0.38vw, 1.5rem);
+  --font-size-text: clamp(1.125rem, 1.08rem + 0.19vw, 1.25rem);
 }
 
 * {
@@ -32,9 +38,12 @@ body {
 
 h1 {
   font-family: var(--font-headline);
+  font-size: var(--font-size-h1);
 }
 
 h2 {
+  font-size: var(--font-size-h2);
+
   position: relative;
   width: fit-content;
 
@@ -46,4 +55,14 @@ h2 {
     width: calc(100% + 1.5rem);
     border-radius: 1rem;
   }
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+}
+p,
+span,
+li,
+a {
+  font-size: var(--font-size-text);
 }

@@ -109,6 +109,13 @@ h2 {
   position: relative;
   width: fit-content;
 
+  margin-top: var(--gap-s);
+  margin-bottom: var(--gap-s);
+
+  &:first-of-type {
+    margin-top: 0;
+  }
+
   &::after {
     content: "";
     display: block;

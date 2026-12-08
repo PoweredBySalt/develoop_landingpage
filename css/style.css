@@ -1,0 +1,46 @@
+:root {
+  /*FARBEN*/
+  --cyan: rgb(79, 201, 255);
+  --lila: rgb(174, 97, 255);
+  --dunkelblau: rgb(0, 42, 58);
+  --hellblau: rgb(246, 251, 255);
+
+  /* VERLÄUFE */
+  --gradient-colors: var(--cyan), var(--lila);
+  --gradient-vertical: linear-gradient(to right, var(--gradient-colors));
+  --gradient-diagonal: linear-gradient(to bottom right, var(--gradient-colors));
+
+  /* SCHRIFTEN */
+  --font-headline: "Unbounded", system-ui, sans-serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-text);
+}
+
+h1 {
+  font-family: var(--font-headline);
+}
+
+h2 {
+  position: relative;
+  width: fit-content;
+
+  &::after {
+    content: "";
+    display: block;
+    background: var(--gradient-vertical);
+    height: 0.3rem;
+    width: calc(100% + 1.5rem);
+    border-radius: 1rem;
+  }
+}

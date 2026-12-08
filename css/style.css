@@ -47,6 +47,8 @@
   /* base in rem = (phone − vw value × 3.75) ÷ 16 */
 
   /*JA DAS IST AUCH KI GENERIERT LASST MICH DOCH -M*/
+
+  --gap-border: 5vw;
 }
 
 * {
@@ -67,17 +69,28 @@ body {
   background-color: var(--dunkelblau);
 }
 
-main section,
-footer {
-  display: block;
-  padding: 0 5%;
+header {
+  position: fixed;
+}
+
+main {
+  width: 100%;
+}
+
+section {
+  padding: var(--gap-l);
 }
 
 footer {
-  width: 100%;
-
   color: var(--dunkelblau);
   background-color: var(--hellblau);
+}
+
+section,
+footer {
+  width: 100%;
+
+  padding: var(--gap-l) var(--gap-border);
 }
 
 h1 {

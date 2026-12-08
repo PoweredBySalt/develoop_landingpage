@@ -26,6 +26,24 @@
   --line-height-h2: 1.2;
   --line-height-h3: 1.2;
   --line-height-text: 1.5;
+
+  /* ABSTÄNDE */
+  /*32px im mockup oder am nähsten*/
+  --gap-s: clamp(2rem, 1.65rem + 1.5vw, 3rem);
+
+  /*40px im mockup oder am nähsten*/
+  --gap-m: clamp(2.5rem, 1.97rem + 2.25vw, 4rem);
+
+  /*56px im mockup oder am nähsten*/
+  --gap-l: clamp(3.5rem, 2.62rem + 3.76vw, 6rem);
+
+  /*72px im mockup oder am nähsten*/
+  --gap-xl: clamp(4.5rem, 3.44rem + 4.51vw, 7.5rem);
+
+  /* vw value = (desktop − phone) ÷ (1440 − 375) × 100 */
+  /* base in rem = (phone − vw value × 3.75) ÷ 16 */
+
+  /*JA DAS IST AUCH KI GENERIERT LASST MICH DOCH -M*/
 }
 
 * {

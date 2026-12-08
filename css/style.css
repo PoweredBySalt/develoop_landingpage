@@ -28,6 +28,9 @@
   --line-height-text: 1.5;
 
   /* ABSTÄNDE */
+  /*16px im mockup oder am nächsten*/
+  --gap-xs: clamp(1rem, 0.82rem + 0.75vw, 1.5rem);
+
   /*32px im mockup oder am nächsten*/
   --gap-s: clamp(2rem, 1.65rem + 1.5vw, 3rem);
 
